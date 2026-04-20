@@ -1,0 +1,1624 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>수능 영어 독해의 절대 비밀: 통념반박 완전 정복 교재</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/fonts-archive/Paperlogy/subsets/Paperlogy-dynamic-subset.css" type="text/css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #ec4899;
+            --accent-color: #10b981;
+            --warning-color: #f59e0b;
+            --danger-color: #ef4444;
+            --background-color: #fefefe;
+            --text-color: #1f2937;
+            --card-background: #ffffff;
+            --light-bg: #f8fafc;
+            --border-color: #e2e8f0;
+            --sidebar-width: 280px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Paperlogy", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        .sidebar {
+            width: var(--sidebar-width);
+            background-color: var(--card-background);
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 100vh;
+            padding: 2rem 1.5rem;
+            border-right: 2px solid var(--border-color);
+            overflow-y: auto;
+            z-index: 1000;
+            box-shadow: 4px 0 20px rgba(99, 102, 241, 0.1);
+        }
+
+        .sidebar-header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background-color: var(--light-bg);
+            border-radius: 12px;
+            border: 2px solid var(--primary-color);
+        }
+
+        .sidebar-title {
+            font-size: 1.4rem;
+            font-weight: 900;
+            color: var(--primary-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .sidebar-subtitle {
+            font-size: 0.9rem;
+            color: var(--secondary-color);
+            font-weight: 600;
+        }
+
+        .nav-link {
+            display: block;
+            padding: 1rem 1.2rem;
+            margin-bottom: 0.5rem;
+            border-radius: 10px;
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .nav-link:hover {
+            background-color: var(--light-bg);
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transform: translateX(5px);
+        }
+
+        .nav-link.active {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            border-color: var(--primary-color);
+            transform: translateX(8px);
+        }
+
+        .nav-link i {
+            width: 25px;
+            margin-right: 10px;
+            text-align: center;
+        }
+
+        main {
+            margin-left: var(--sidebar-width);
+            padding: 3rem 4rem;
+            min-height: 100vh;
+        }
+
+        .content-section {
+            scroll-margin-top: 2rem;
+            margin-bottom: 5rem;
+        }
+
+        .section-title {
+            font-size: 3rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            border-bottom: 4px solid var(--primary-color);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+        }
+
+        .section-subtitle {
+            font-size: 1.4rem;
+            color: var(--secondary-color);
+            margin-bottom: 2.5rem;
+            font-weight: 600;
+        }
+
+        .card {
+            background-color: var(--card-background);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.1);
+            border: 2px solid var(--border-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 12px 35px rgba(99, 102, 241, 0.15);
+        }
+
+        .card-title {
+            font-size: 1.6rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary-color);
+            display: flex;
+            align-items: center;
+        }
+
+        .card-title i {
+            margin-right: 12px;
+            color: var(--secondary-color);
+            font-size: 1.4rem;
+        }
+
+        .highlight-box {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 3rem;
+            border-radius: 20px;
+            margin: 3rem 0;
+            text-align: center;
+            position: relative;
+            border: 3px solid var(--secondary-color);
+        }
+
+        .highlight-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .highlight-text {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin: 3rem 0;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin: 3rem 0;
+        }
+
+        .steps-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin: 3rem 0;
+        }
+
+        .step-card {
+            background: var(--card-background);
+            border-radius: 16px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 6px 20px rgba(16, 185, 129, 0.1);
+            border: 2px solid var(--accent-color);
+            transition: all 0.3s ease;
+        }
+
+        .step-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(16, 185, 129, 0.2);
+        }
+
+        .step-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: var(--accent-color);
+            margin-bottom: 1rem;
+        }
+
+        .step-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-color);
+        }
+
+        .step-description {
+            font-size: 1rem;
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .signal-words {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .signal-word {
+            background-color: var(--secondary-color);
+            color: #ffffff;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+            border: 2px solid var(--primary-color);
+        }
+
+        .example-container {
+            background: var(--light-bg);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin: 2.5rem 0;
+            border: 2px solid var(--warning-color);
+        }
+
+        .example-step {
+            margin-bottom: 2rem;
+            padding: 1.5rem;
+            background: var(--card-background);
+            border-radius: 12px;
+            border-left: 6px solid var(--secondary-color);
+            box-shadow: 0 4px 12px rgba(236, 72, 153, 0.1);
+        }
+
+        .example-label {
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-bottom: 0.8rem;
+            font-size: 1.1rem;
+        }
+
+        .example-text {
+            font-style: italic;
+            color: var(--text-color);
+            margin-bottom: 0.5rem;
+            font-size: 1.05rem;
+        }
+
+        .example-translation {
+            color: #64748b;
+            font-size: 0.95rem;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin: 3rem 0;
+        }
+
+        .comparison-card {
+            background: var(--card-background);
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        .comparison-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+            text-align: center;
+            padding: 1.5rem;
+            border-radius: 12px;
+            color: #ffffff;
+        }
+
+        .trap-card {
+            border: 3px solid var(--danger-color);
+        }
+
+        .trap-card .comparison-title {
+            background-color: var(--danger-color);
+        }
+
+        .truth-card {
+            border: 3px solid var(--accent-color);
+        }
+
+        .truth-card .comparison-title {
+            background-color: var(--accent-color);
+        }
+
+        .bullet-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .bullet-list li {
+            margin-bottom: 1.2rem;
+            padding-left: 2.5rem;
+            position: relative;
+            line-height: 1.7;
+            font-size: 1.05rem;
+        }
+
+        .bullet-list li::before {
+            content: '▶';
+            color: var(--secondary-color);
+            font-weight: bold;
+            font-size: 1.2rem;
+            position: absolute;
+            left: 0;
+        }
+
+        .formula-box {
+            background-color: var(--warning-color);
+            color: #ffffff;
+            padding: 3rem;
+            border-radius: 20px;
+            text-align: center;
+            margin: 3rem 0;
+            border: 3px solid var(--primary-color);
+        }
+
+        .formula-text {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 1.5rem;
+        }
+
+        .formula-subtext {
+            font-size: 1.3rem;
+            opacity: 0.95;
+        }
+
+        .checklist {
+            background: #f0f9ff;
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin: 2.5rem 0;
+            border: 2px solid #0ea5e9;
+        }
+
+        .checklist-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 1.5rem;
+            padding: 1rem;
+            background: var(--card-background);
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .checklist-item:hover {
+            background-color: #f1f5f9;
+        }
+
+        .checklist-item input[type="checkbox"] {
+            margin-right: 1.5rem;
+            margin-top: 0.3rem;
+            width: 20px;
+            height: 20px;
+            accent-color: var(--primary-color);
+        }
+
+        .percentage-circle {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            background-color: var(--primary-color);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 2rem auto;
+            position: relative;
+            border: 8px solid var(--secondary-color);
+        }
+
+        .percentage-circle::before {
+            content: '90%';
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        .topics-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 2.5rem 0;
+        }
+
+        .topic-tag {
+            background-color: var(--accent-color);
+            color: #ffffff;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 1rem;
+            border: 2px solid var(--primary-color);
+        }
+
+        .practice-container {
+            background: var(--light-bg);
+            border-radius: 16px;
+            padding: 2.5rem;
+            margin: 2.5rem 0;
+            border: 2px solid var(--primary-color);
+        }
+
+        .answer-box {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 1.5rem;
+            border-radius: 12px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.1rem;
+            margin-top: 1rem;
+        }
+
+        .golden-rule {
+            background-color: #fef3c7;
+            border: 3px solid var(--warning-color);
+            padding: 2.5rem;
+            border-radius: 16px;
+            margin: 2.5rem 0;
+        }
+
+        .golden-rule h3 {
+            color: var(--warning-color);
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        @media (max-width: 1024px) {
+            .sidebar {
+                width: 250px;
+            }
+            
+            main {
+                margin-left: 250px;
+                padding: 2rem 3rem;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .sidebar {
+                transform: translateX(-100%);
+                z-index: 1000;
+            }
+            
+            main {
+                margin-left: 0;
+                padding: 1.5rem;
+            }
+            
+            .grid-2, .comparison-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .section-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-title">🚨 통념반박 완전정복</div>
+            <div class="sidebar-subtitle">수능 영어 독해의 절대 비밀</div>
+        </div>
+        <nav id="main-nav">
+            <a href="#intro" class="nav-link active"><i class="fas fa-home"></i>개념 정의</a>
+            <a href="#ratio" class="nav-link"><i class="fas fa-chart-pie"></i>구성 비율</a>
+            <a href="#formula" class="nav-link"><i class="fas fa-list-ol"></i>5단계 공식</a>
+            <a href="#signals" class="nav-link"><i class="fas fa-exclamation-triangle"></i>신호어 판별</a>
+            <a href="#examples" class="nav-link"><i class="fas fa-lightbulb"></i>실전 예시</a>
+            <a href="#reasons" class="nav-link"><i class="fas fa-question-circle"></i>90% 이유</a>
+            <a href="#detection" class="nav-link"><i class="fas fa-search"></i>즉시 판별법</a>
+            <a href="#strategy" class="nav-link"><i class="fas fa-trophy"></i>완벽 공략법</a>
+            <a href="#topics" class="nav-link"><i class="fas fa-tags"></i>빈출 소재</a>
+            <a href="#general" class="nav-link"><i class="fas fa-file-alt"></i>일반 주장 구조</a>
+            <a href="#general-signals" class="nav-link"><i class="fas fa-language"></i>일반 주장 신호어</a>
+            <a href="#comparison" class="nav-link"><i class="fas fa-balance-scale"></i>90% vs 10%</a>
+            <a href="#practice" class="nav-link"><i class="fas fa-dumbbell"></i>실전 연습</a>
+            <a href="#master-formula" class="nav-link"><i class="fas fa-crown"></i>마스터 공식</a>
+            <a href="#checklist" class="nav-link"><i class="fas fa-check-square"></i>마스터 체크</a>
+            <a href="#conclusion" class="nav-link"><i class="fas fa-flag-checkered"></i>최종 결론</a>
+        </nav>
+    </aside>
+
+    <main>
+        <section id="intro" class="content-section">
+            <h1 class="section-title">🚨 수능 영어 독해의 절대 비밀: 통념반박</h1>
+            <p class="section-subtitle">수능 영어의 압도적 패턴을 한 단어로 정의하면: "통념반박"</p>
+            
+            <div class="highlight-box">
+                <div class="highlight-content">
+                    <div class="highlight-text">⚡ 핵심 개념: 통념반박이 90%다!</div>
+                    <p>수능 영어의 압도적 패턴을 한 단어로 정의하면: "통념반박"</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-book"></i>통념반박의 정의</h3>
+                <p><strong>통념반박(通念反駁):</strong> 일반인들이 당연하게 여기는 상식이나 믿음을 과학적 근거나 새로운 관점으로 뒤집는 글의 구조</p>
+            </div>
+        </section>
+
+        <section id="ratio" class="content-section">
+            <h2 class="section-title">📊 수능 영어 지문 구성 비율</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <div class="percentage-circle"></div>
+                    <div style="text-align: center;">
+                        <h4 style="color: var(--primary-color); font-size: 1.4rem; margin: 1rem 0;">압도적 다수는 통념반박</h4>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3 class="card-title"><i class="fas fa-chart-bar"></i>구체적 비율</h3>
+                    <div style="margin: 2rem 0;">
+                        <div style="background: var(--primary-color); color: white; padding: 1.5rem; border-radius: 12px; margin-bottom: 1.5rem; border: 2px solid var(--secondary-color);">
+                            <strong>🔴 통념반박 구조 - 90% (압도적 다수)</strong><br>
+                            "사람들은 A라고 생각하지만, 실제로는 A가 아니다"
+                        </div>
+                        <div style="background: var(--secondary-color); color: white; padding: 1.5rem; border-radius: 12px; border: 2px solid var(--primary-color);">
+                            <strong>🟢 일반 주장 구조 - 10% (소수)</strong><br>
+                            "A이다. 왜냐하면..."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="formula" class="content-section">
+            <h2 class="section-title">🎯 통념반박의 5단계 공식</h2>
+            
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-title">통념 제시 (함정 설정)</div>
+                    <div class="step-description">
+                        ❌ "Most people believe that..."<br>
+                        ❌ "It is widely assumed that..."<br>
+                        ❌ "Common sense suggests that..."<br>
+                        ❌ "Traditionally, people think..."<br>
+                        ❌ "Many assume that..."
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-title">반박 신호 (뒤집기 시작)</div>
+                    <div class="step-description">
+                        🚨 "However..."<br>
+                        🚨 "But recent research shows..."<br>
+                        🚨 "On the contrary..."<br>
+                        🚨 "In reality..."<br>
+                        🚨 "The truth is..."
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-title">진실 폭로 (화자의 진짜 주장)</div>
+                    <div class="step-description">
+                        ✅ "Studies reveal that..."<br>
+                        ✅ "Evidence indicates that..."<br>
+                        ✅ "Research demonstrates that..."<br>
+                        ✅ "Scientists have found that..."
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-title">근거 제시 (왜 통념이 틀렸는가)</div>
+                    <div class="step-description">
+                        📈 "For example..."<br>
+                        📈 "Data shows..."<br>
+                        📈 "Experiments prove..."<br>
+                        📈 "Consider the case of..."
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <div class="step-title">결론 강화 (통념반박 완성)</div>
+                    <div class="step-description">
+                        🎯 "Therefore..."<br>
+                        🎯 "This proves that..."<br>
+                        🎯 "As a result..."<br>
+                        🎯 "Hence, we must..."
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="signals" class="content-section">
+            <h2 class="section-title">⚡ 통념반박 즉시 판별법</h2>
+            
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-exclamation-triangle"></i>🚨 통념반박 확실 신호어들</h3>
+                <div class="signal-words">
+                    <div class="signal-word">"Many people believe..." → 100% 통념반박</div>
+                    <div class="signal-word">"It is commonly thought..." → 100% 통념반박</div>
+                    <div class="signal-word">"Most assume..." → 100% 통념반박</div>
+                    <div class="signal-word">"Conventional wisdom..." → 100% 통념반박</div>
+                    <div class="signal-word">"People generally think..." → 100% 통념반박</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-stopwatch"></i>🎯 3초 판별법</h3>
+                <div class="steps-container">
+                    <div class="step-card">
+                        <div class="step-number">1초</div>
+                        <div class="step-title">첫 문장에 위 표현 있나?</div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2초</div>
+                        <div class="step-title">2-3문장에 "However" 있나?</div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3초</div>
+                        <div class="step-title">있으면 → 통념반박 확정!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="examples" class="content-section">
+            <h2 class="section-title">💥 통념반박 실전 예시</h2>
+            
+            <div class="grid-2">
+                <div class="example-container">
+                    <h3 style="color: var(--primary-color); font-weight: 700; margin-bottom: 1.5rem;">예시 1: 멀티태스킹 통념반박</h3>
+                    
+                    <div class="example-step">
+                        <div class="example-label">📍 1단계(통념):</div>
+                        <div class="example-text">"Most people believe multitasking boosts productivity."</div>
+                        <div class="example-translation">(대부분 사람들은 멀티태스킹이 생산성을 높인다고 믿는다)</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">🚨 2단계(반박):</div>
+                        <div class="example-text">"However, this assumption is completely wrong."</div>
+                        <div class="example-translation">(그러나 이 가정은 완전히 틀렸다)</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">✅ 3단계(진실):</div>
+                        <div class="example-text">"Research shows multitasking actually reduces efficiency by 40%."</div>
+                        <div class="example-translation">(연구에 따르면 멀티태스킹은 실제로 효율성을 40% 감소시킨다)</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">📈 4단계(근거):</div>
+                        <div class="example-text">"For instance, people take 25% longer to complete tasks when switching between activities."</div>
+                        <div class="example-translation">(예를 들어, 사람들은 활동을 전환할 때 업무 완료에 25% 더 오래 걸린다)</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">🎯 5단계(결론):</div>
+                        <div class="example-text">"Therefore, focusing on one task at a time is the key to true productivity."</div>
+                        <div class="example-translation">(따라서 한 번에 한 가지 업무에 집중하는 것이 진정한 생산성의 열쇠다)</div>
+                    </div>
+                </div>
+
+                <div class="example-container">
+                    <h3 style="color: var(--primary-color); font-weight: 700; margin-bottom: 1.5rem;">예시 2: 선택의 역설 통념반박</h3>
+                    
+                    <div class="example-step">
+                        <div class="example-label">📍 통념:</div>
+                        <div class="example-text">"People assume more choices always lead to better decisions."</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">🚨 반박:</div>
+                        <div class="example-text">"But psychologists have discovered the opposite is true."</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">✅ 진실:</div>
+                        <div class="example-text">"Too many options create decision paralysis and regret."</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">📈 근거:</div>
+                        <div class="example-text">"When offered 24 jam varieties, only 3% of customers bought anything, compared to 30% when given just 6 options."</div>
+                    </div>
+
+                    <div class="example-step">
+                        <div class="example-label">🎯 결론:</div>
+                        <div class="example-text">"Limited choices actually increase satisfaction and decision quality."</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="reasons" class="content-section">
+            <h2 class="section-title">🔥 왜 통념반박이 90%인가?</h2>
+            
+            <div class="grid-2">
+                <div class="card">
+                    <h3 class="card-title"><i class="fas fa-bomb"></i>1. 충격 효과 극대화</h3>
+                    <ul class="bullet-list">
+                        <li>학생들의 고정관념을 깨뜨리는 것이 목적</li>
+                        <li>"앗, 내가 알던 게 틀렸네!" → 강한 기억 효과</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="card-title"><i class="fas fa-filter"></i>2. 변별력 확보</h3>
+                    <ul class="bullet-list">
+                        <li>성급한 학생: 첫 문장만 보고 함정에 빠짐</li>
+                        <li>신중한 학생: 끝까지 읽고 진실을 파악</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="card-title"><i class="fas fa-brain"></i>3. 비판적 사고력 평가</h3>
+                    <ul class="bullet-list">
+                        <li>표면적 정보에 속지 않는 능력 측정</li>
+                        <li>"정말 그럴까?" 의심하는 습관 기르기</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 class="card-title"><i class="fas fa-globe"></i>4. 현실 반영</h3>
+                    <ul class="bullet-list">
+                        <li>학술 논문 = 기존 이론 뒤집기</li>
+                        <li>사회 발전 = 고정관념 극복</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="detection" class="content-section">
+            <h2 class="section-title">⚡ 통념반박 즉시 판별법</h2>
+            
+            <div class="highlight-box">
+                <div class="highlight-content">
+                    <div class="highlight-text">🚨 통념반박 확실 신호어들</div>
+                    <p>이 표현들이 나오면 100% 통념반박입니다!</p>
+                </div>
+            </div>
+
+            <div class="signal-words">
+                <div class="signal-word">"Many people believe..." → 100% 통념반박</div>
+                <div class="signal-word">"It is commonly thought..." → 100% 통념반박</div>
+                <div class="signal-word">"Most assume..." → 100% 통념반박</div>
+                <div class="signal-word">"Conventional wisdom..." → 100% 통념반박</div>
+                <div class="signal-word">"People generally think..." → 100% 통념반박</div>
+            </div>
+        </section>
+
+        <section id="strategy" class="content-section">
+            <h2 class="section-title">🏆 통념반박 완벽 공략법</h2>
+            
+            <div class="steps-container">
+                <div class="step-card">
+                    <div class="step-number">Step 1</div>
+                    <div class="step-title">함정 인식</div>
+                    <div class="step-description">
+                        "많은 사람들이 생각하는 것" = 함정이다!<br>
+                        절대 정답이 아니다!
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">Step 2</div>
+                    <div class="step-title">진실 찾기</div>
+                    <div class="step-description">
+                        "However" 이후 = 화자의 진짜 주장<br>
+                        여기서 정답이 나온다!
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">Step 3</div>
+                    <div class="step-title">선택지 분석</div>
+                    <div class="step-description">
+                        ❌ 통념과 일치하는 선택지 = 함정<br>
+                        ✅ 반박 내용과 일치하는 선택지 = 정답
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="topics" class="content-section">
+            <h2 class="section-title">💡 통념반박 자주 나오는 주제들</h2>
+            
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-fire"></i>🔥 빈출 통념반박 소재</h3>
+                <div class="topics-grid">
+                    <div class="topic-tag">멀티태스킹의 효율성 → 실제로는 비효율</div>
+                    <div class="topic-tag">많은 선택의 이점 → 실제로는 선택 마비</div>
+                    <div class="topic-tag">완벽주의의 필요성 → 실제로는 해로움</div>
+                    <div class="topic-tag">경쟁의 긍정적 효과 → 실제로는 부작용</div>
+                    <div class="topic-tag">기술 발전의 무조건적 이점 → 실제로는 문제점</div>
+                    <div class="topic-tag">개인주의의 우수성 → 실제로는 한계</div>
+                    <div class="topic-tag">즉시 만족의 당연함 → 실제로는 위험</div>
+                    <div class="topic-tag">외모의 중요성 → 실제로는 과대평가</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="general" class="content-section">
+            <h2 class="section-title">🟢 나머지 10%: 일반 주장 구조</h2>
+            
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-question"></i>언제 일반 주장 구조가 나오나?</h3>
+                <ul class="bullet-list">
+                    <li><strong>과학/기술 설명문:</strong> 객관적 사실 전달</li>
+                    <li><strong>명백히 긍정적인 주제:</strong> 운동, 독서, 환경보호 등</li>
+                    <li><strong>새로운 발견/혁신 소개:</strong> 최신 연구 결과 등</li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-list-ol"></i>일반 주장 구조의 5단계</h3>
+                <div class="steps-container">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div class="step-title">명확한 주장 제시</div>
+                        <div class="step-description">
+                            ✅ "Regular exercise is essential for mental health."<br>
+                            ✅ "Reading books significantly enhances cognitive abilities."<br>
+                            ✅ "Collaboration leads to better problem-solving."
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div class="step-title">구체적 예시</div>
+                        <div class="step-description">
+                            📝 "For example, people who exercise regularly show 30% lower anxiety levels."<br>
+                            📝 "Studies of avid readers reveal enhanced empathy and critical thinking skills."<br>
+                            📝 "Teams consistently outperform individuals in complex tasks."
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div class="step-title">전문가 인용</div>
+                        <div class="step-description">
+                            🎓 "As Dr. Smith, a renowned psychologist, notes: 'Physical activity directly stimulates endorphin production.'"<br>
+                            🎓 "According to Harvard research, reading fiction improves emotional intelligence."<br>
+                            🎓 "Professor Johnson argues that diverse perspectives lead to innovative solutions."
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <div class="step-title">추가 근거</div>
+                        <div class="step-description">
+                            📊 "Moreover, brain scans show increased activity in regions associated with mood regulation."<br>
+                            📊 "Furthermore, longitudinal studies confirm lifelong cognitive benefits."<br>
+                            📊 "Additionally, collaborative teams show 25% higher success rates."
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">5</div>
+                        <div class="step-title">결론 강화</div>
+                        <div class="step-description">
+                            🎯 "Therefore, incorporating exercise into daily routines should be everyone's priority."<br>
+                            🎯 "Hence, reading should be viewed as essential as physical exercise."<br>
+                            🎯 "This proves that teamwork is indispensable for complex problem-solving."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="general-signals" class="content-section">
+            <h2 class="section-title">🔤 일반 주장 구조 신호어들</h2>
+            
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-language"></i>일반 주장 구조 신호어들</h3>
+                <div class="grid-3">
+                    <div class="card">
+                        <h4 style="color: var(--primary-color); font-weight: 700; margin-bottom: 1rem;">주장 제시</h4>
+                        <ul class="bullet-list">
+                            <li>"Research clearly shows..."</li>
+                            <li>"It is evident that..."</li>
+                            <li>"Studies confirm..."</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4 style="color: var(--secondary-color); font-weight: 700; margin-bottom: 1rem;">예시</h4>
+                        <ul class="bullet-list">
+                            <li>"For example"</li>
+                            <li>"For instance"</li>
+                            <li>"Consider..."</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4 style="color: var(--accent-color); font-weight: 700; margin-bottom: 1rem;">인용</h4>
+                        <ul class="bullet-list">
+                            <li>"According to..."</li>
+                            <li>"As X notes..."</li>
+                            <li>"Experts agree..."</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4 style="color: var(--warning-color); font-weight: 700; margin-bottom: 1rem;">추가 근거</h4>
+                        <ul class="bullet-list">
+                            <li>"Moreover"</li>
+                            <li>"Furthermore"</li>
+                            <li>"Additionally"</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h4 style="color: var(--danger-color); font-weight: 700; margin-bottom: 1rem;">결론</h4>
+                        <ul class="bullet-list">
+                            <li>"Therefore"</li>
+                            <li>"Hence"</li>
+                            <li>"This demonstrates..."</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="comparison" class="content-section">
+            <h2 class="section-title">🔥 90% vs 10% 완벽 구분법</h2>
+            
+            <div class="comparison-grid">
+                <div class="comparison-card trap-card">
+                    <div class="comparison-title">🚨 통념반박 (90%) 특징</div>
+                    <ul class="bullet-list">
+                        <li>❌ 첫 문장: "Many people think..." (함정 설정)</li>
+                        <li>🚨 전환: "However..." (반박 시작)</li>
+                        <li>✅ 진실: 통념과 정반대 내용</li>
+                        <li>🎯 목적: 고정관념 깨뜨리기</li>
+                    </ul>
+                </div>
+                <div class="comparison-card truth-card">
+                    <div class="comparison-title">🟢 일반 주장 (10%) 특징</div>
+                    <ul class="bullet-list">
+                        <li>✅ 첫 문장: 명확하고 직접적인 주장</li>
+                        <li>📝 전개: 예시와 근거로 뒷받침</li>
+                        <li>🎓 인용: 전문가 의견으로 권위 부여</li>
+                        <li>🎯 목적: 주장 강화하기</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="practice" class="content-section">
+            <h2 class="section-title">🎯 실전 구분 연습</h2>
+            
+            <div class="grid-2">
+                <div class="practice-container">
+                    <h3 style="color: var(--primary-color); font-weight: 700; margin-bottom: 1.5rem;">예시 A: 어떤 구조일까?</h3>
+                    <div style="background: #f0f9ff; padding: 2rem; border-radius: 12px; border: 2px solid #0ea5e9; margin-bottom: 1.5rem; font-style: italic;">
+                        "Most students believe that cramming before exams is effective. However, research shows that spaced learning leads to 60% better retention. Therefore, students should avoid last-minute studying."
+                    </div>
+                    <div class="answer-box">
+                        → 답: 통념반박 (90%)
+                    </div>
+                </div>
+
+                <div class="practice-container">
+                    <h3 style="color: var(--secondary-color); font-weight: 700; margin-bottom: 1.5rem;">예시 B: 어떤 구조일까?</h3>
+                    <div style="background: #f0f9ff; padding: 2rem; border-radius: 12px; border: 2px solid #0ea5e9; margin-bottom: 1.5rem; font-style: italic;">
+                        "Regular meditation significantly reduces stress and improves focus. Studies show that people who meditate daily have 40% lower cortisol levels. Therefore, meditation should be part of everyone's routine."
+                    </div>
+                    <div class="answer-box" style="background-color: var(--secondary-color);">
+                        → 답: 일반 주장 (10%)
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="master-formula" class="content-section">
+            <h2 class="section-title">🚨 통념반박 마스터 공식</h2>
+            
+            <div class="golden-rule">
+                <h3>황금 공식: 90% = 통념반박</h3>
+                <div style="text-align: center; font-size: 1.2rem; font-weight: 600; line-height: 2;">
+                    수능 독해 = 통념반박 마스터하기<br>
+                    통념반박 = 첫 번째 견해 버리기<br>
+                    정답 = "However" 이후 내용
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-gem"></i>절대 기억할 3가지</h3>
+                <div class="steps-container">
+                    <div class="step-card" style="border-color: var(--danger-color);">
+                        <div style="font-size: 3rem; color: var(--danger-color); margin-bottom: 1rem;">⚠️</div>
+                        <div class="step-title">"Many people think" = 함정의 시작</div>
+                    </div>
+                    <div class="step-card" style="border-color: var(--accent-color);">
+                        <div style="font-size: 3rem; color: var(--accent-color); margin-bottom: 1rem;">✨</div>
+                        <div class="step-title">"However" = 정답의 시작</div>
+                    </div>
+                    <div class="step-card" style="border-color: var(--warning-color);">
+                        <div style="font-size: 3rem; color: var(--warning-color); margin-bottom: 1rem;">🎯</div>
+                        <div class="step-title">첫 번째 견해 ≠ 화자 의견</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="checklist" class="content-section">
+            <h2 class="section-title">🎯 완벽 마스터 실전 체크리스트</h2>
+            
+            <div class="grid-2">
+                <div class="checklist">
+                    <h3 style="color: var(--primary-color); font-weight: 700; margin-bottom: 2rem; text-align: center;">✅ 통념반박 (90%) 마스터 확인</h3>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check1">
+                        <label for="check1">"Many people believe" 보면 즉시 통념반박 의심</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check2">
+                        <label for="check2">"However" 발견 시 진짜 내용 시작 인식</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check3">
+                        <label for="check3">첫 번째 견해를 선택지에서 배제</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check4">
+                        <label for="check4">반박 이후 내용에서 정답 찾기</label>
+                    </div>
+                </div>
+
+                <div class="checklist">
+                    <h3 style="color: var(--secondary-color); font-weight: 700; margin-bottom: 2rem; text-align: center;">✅ 일반 주장 (10%) 마스터 확인</h3>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check5">
+                        <label for="check5">첫 문장이 명확한 주장인지 확인</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check6">
+                        <label for="check6">"However" 없이 쭉 같은 방향으로 전개되는지 파악</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check7">
+                        <label for="check7">예시와 인용이 주장을 뒷받침하는지 확인</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="check8">
+                        <label for="check8">첫 문장 주장 = 화자 의견임을 인식</label>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="conclusion" class="content-section">
+            <h2 class="section-title">💥 최종 결론: 통념반박 = 수능 영어의 진리</h2>
+            
+            <div class="formula-box">
+                <div class="formula-text">90% 통념반박 + 10% 일반 주장 = 100% 완벽 대비</div>
+                <div class="formula-subtext">수능 영어 = 통념반박 게임</div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-heart"></i>수능 영어의 진실</h3>
+                <ul class="bullet-list">
+                    <li><strong>90%는 통념반박:</strong> 함정을 피하고 진실을 찾아라</li>
+                    <li><strong>10%는 일반 주장:</strong> 첫 주장을 끝까지 밀어붙여라</li>
+                    <li><strong>구분은 첫 3문장:</strong> 여기서 모든 것이 결정된다</li>
+                </ul>
+            </div>
+
+            <div class="highlight-box">
+                <div class="highlight-content">
+                    <div class="highlight-text">마지막 당부</div>
+                    <p style="font-size: 1.3rem;">수능 영어 = 통념반박 게임<br>
+                    통념 = 함정<br>
+                    반박 = 정답<br>
+                    이 원리만 알면 수능 독해 100% 정복!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROBLEM-SOLUTION 섹션 시작 ===== -->
+
+        <section id="ps-intro" class="content-section">
+            <h1 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">🔧 수능 영어 독해의 두 번째 비밀: Problem-Solution</h1>
+            <p class="section-subtitle">문제 제기 → 해결책 제시의 논리 구조를 완전히 정복하라!</p>
+
+            <div class="highlight-box" style="background-color: var(--warning-color); border-color: var(--primary-color);">
+                <div class="highlight-content">
+                    <div class="highlight-text">🔧 핵심 개념: Problem-Solution 구조란?</div>
+                    <p>현실의 문제를 제시하고, 그 문제를 해결하는 방법을 논리적으로 전개하는 글의 구조</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-book"></i>Problem-Solution의 정의</h3>
+                <p><strong>Problem-Solution 구조:</strong> 특정 상황에서 발생하는 문제(Problem)를 명확히 제시한 뒤, 그 문제를 해결하기 위한 구체적인 방안(Solution)을 논리적으로 전개하는 글의 구조</p>
+                <br>
+                <p style="color: var(--secondary-color); font-weight: 600;">💡 통념반박과의 차이: 통념반박은 "틀린 생각 → 진실"이고, Problem-Solution은 "문제 → 해결책"이다!</p>
+            </div>
+
+            <div class="grid-2" style="margin-top: 2rem;">
+                <div class="card" style="border-color: var(--danger-color);">
+                    <h3 class="card-title" style="color: var(--danger-color);"><i class="fas fa-exclamation-circle"></i>Problem 파트의 특징</h3>
+                    <ul class="bullet-list">
+                        <li>사회적, 환경적, 개인적 문제를 구체적으로 제시</li>
+                        <li>부정적 결과나 피해를 강조하여 심각성 부각</li>
+                        <li>통계, 사례, 연구결과로 문제의 실재성 증명</li>
+                        <li>독자의 공감과 위기감을 유도</li>
+                    </ul>
+                </div>
+                <div class="card" style="border-color: var(--accent-color);">
+                    <h3 class="card-title" style="color: var(--accent-color);"><i class="fas fa-lightbulb"></i>Solution 파트의 특징</h3>
+                    <ul class="bullet-list">
+                        <li>문제를 직접 해결하는 구체적 방안 제시</li>
+                        <li>실현 가능성과 효과를 근거로 뒷받침</li>
+                        <li>긍정적 결과와 변화를 예시로 제시</li>
+                        <li>독자에게 행동 촉구 또는 관점 변화 요청</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="ps-formula" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">🎯 Problem-Solution의 5단계 공식</h2>
+
+            <div class="steps-container">
+                <div class="step-card" style="border-color: var(--danger-color);">
+                    <div class="step-number" style="color: var(--danger-color);">1</div>
+                    <div class="step-title">문제 제기 (Problem 설정)</div>
+                    <div class="step-description">
+                        ❌ "One of the biggest challenges is..."<br>
+                        ❌ "A serious problem facing... is..."<br>
+                        ❌ "Many communities struggle with..."<br>
+                        ❌ "The issue of... has become critical."<br>
+                        ❌ "There is a growing concern about..."
+                    </div>
+                </div>
+                <div class="step-card" style="border-color: var(--warning-color);">
+                    <div class="step-number" style="color: var(--warning-color);">2</div>
+                    <div class="step-title">문제 심화 (결과 강조)</div>
+                    <div class="step-description">
+                        ⚠️ "This leads to..."<br>
+                        ⚠️ "As a result, ... suffer from..."<br>
+                        ⚠️ "The consequences are devastating..."<br>
+                        ⚠️ "Without action, ... will worsen."<br>
+                        ⚠️ "Studies show that ... has increased by..."
+                    </div>
+                </div>
+                <div class="step-card" style="border-color: var(--primary-color);">
+                    <div class="step-number" style="color: var(--primary-color);">3</div>
+                    <div class="step-title">해결책 전환 (Solution 시작)</div>
+                    <div class="step-description">
+                        ✅ "However, there is a solution..."<br>
+                        ✅ "Fortunately, research suggests..."<br>
+                        ✅ "The key is to..."<br>
+                        ✅ "One effective approach is..."<br>
+                        ✅ "To address this, we must..."
+                    </div>
+                </div>
+                <div class="step-card" style="border-color: var(--accent-color);">
+                    <div class="step-number" style="color: var(--accent-color);">4</div>
+                    <div class="step-title">해결책 근거 (효과 입증)</div>
+                    <div class="step-description">
+                        📈 "For example, cities that adopted..."<br>
+                        📈 "Evidence shows that this approach..."<br>
+                        📈 "When implemented, results show..."<br>
+                        📈 "Studies prove that ... reduces..."
+                    </div>
+                </div>
+                <div class="step-card" style="border-color: var(--secondary-color);">
+                    <div class="step-number" style="color: var(--secondary-color);">5</div>
+                    <div class="step-title">행동 촉구 (결론 강화)</div>
+                    <div class="step-description">
+                        🎯 "Therefore, we must act now..."<br>
+                        🎯 "It is essential that we..."<br>
+                        🎯 "Only by doing so can we..."<br>
+                        🎯 "This requires immediate action..."
+                    </div>
+                </div>
+            </div>
+
+            <div class="formula-box" style="background-color: var(--warning-color);">
+                <div class="formula-text">Problem → Cause → Effect → Solution → Result</div>
+                <div class="formula-subtext">문제 → 원인 → 결과 → 해결책 → 효과 = Problem-Solution 완성!</div>
+            </div>
+        </section>
+
+        <section id="ps-signals" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">⚡ Problem-Solution 즉시 판별법</h2>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-exclamation-triangle"></i>🚨 Problem 확실 신호어들</h3>
+                <div class="signal-words">
+                    <div class="signal-word" style="background-color: var(--danger-color);">"A growing problem is..." → Problem 시작</div>
+                    <div class="signal-word" style="background-color: var(--danger-color);">"Many people suffer from..." → Problem 시작</div>
+                    <div class="signal-word" style="background-color: var(--danger-color);">"This has led to serious..." → 문제 심화</div>
+                    <div class="signal-word" style="background-color: var(--danger-color);">"The situation is worsening..." → 문제 심화</div>
+                    <div class="signal-word" style="background-color: var(--danger-color);">"Without change, ... will..." → 위기감 조성</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-check-circle"></i>✅ Solution 확실 신호어들</h3>
+                <div class="signal-words">
+                    <div class="signal-word" style="background-color: var(--accent-color);">"The solution lies in..." → Solution 시작</div>
+                    <div class="signal-word" style="background-color: var(--accent-color);">"Fortunately, we can..." → Solution 시작</div>
+                    <div class="signal-word" style="background-color: var(--accent-color);">"To address this issue..." → Solution 전환</div>
+                    <div class="signal-word" style="background-color: var(--accent-color);">"One effective strategy is..." → Solution 제시</div>
+                    <div class="signal-word" style="background-color: var(--accent-color);">"By implementing..." → Solution 방법</div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-stopwatch"></i>🎯 3초 판별법</h3>
+                <div class="steps-container">
+                    <div class="step-card" style="border-color: var(--danger-color);">
+                        <div class="step-number" style="color: var(--danger-color);">1초</div>
+                        <div class="step-title">첫 문장에 문제/위기 표현 있나?</div>
+                    </div>
+                    <div class="step-card" style="border-color: var(--warning-color);">
+                        <div class="step-number" style="color: var(--warning-color);">2초</div>
+                        <div class="step-title">중간에 "However/Fortunately/The key" 있나?</div>
+                    </div>
+                    <div class="step-card" style="border-color: var(--accent-color);">
+                        <div class="step-number" style="color: var(--accent-color);">3초</div>
+                        <div class="step-title">있으면 → Problem-Solution 확정!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ps-examples" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">💥 Problem-Solution 실전 예시</h2>
+
+            <div class="grid-2">
+                <div class="example-container" style="border-color: var(--warning-color);">
+                    <h3 style="color: var(--warning-color); font-weight: 700; margin-bottom: 1.5rem;">예시 1: 도시 소음 오염</h3>
+
+                    <div class="example-step" style="border-left-color: var(--danger-color);">
+                        <div class="example-label" style="color: var(--danger-color);">📍 1단계(문제 제기):</div>
+                        <div class="example-text">"Noise pollution in urban areas has reached alarming levels."</div>
+                        <div class="example-translation">(도시 지역의 소음 공해가 심각한 수준에 달했다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--warning-color);">
+                        <div class="example-label" style="color: var(--warning-color);">⚠️ 2단계(문제 심화):</div>
+                        <div class="example-text">"Chronic exposure causes sleep disorders, increased stress, and even cardiovascular disease."</div>
+                        <div class="example-translation">(만성적 노출은 수면장애, 스트레스 증가, 심지어 심혈관 질환을 유발한다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--primary-color);">
+                        <div class="example-label" style="color: var(--primary-color);">✅ 3단계(해결 전환):</div>
+                        <div class="example-text">"Fortunately, cities can combat this through smart urban planning."</div>
+                        <div class="example-translation">(다행히 도시들은 스마트 도시 계획을 통해 이를 해결할 수 있다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--accent-color);">
+                        <div class="example-label" style="color: var(--accent-color);">📈 4단계(해결 근거):</div>
+                        <div class="example-text">"Installing green barriers and soundproof windows reduced noise by 30% in Amsterdam."</div>
+                        <div class="example-translation">(녹지 장벽과 방음창 설치로 암스테르담에서 소음이 30% 감소했다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--secondary-color);">
+                        <div class="example-label" style="color: var(--secondary-color);">🎯 5단계(행동 촉구):</div>
+                        <div class="example-text">"Therefore, all cities must urgently adopt noise reduction policies."</div>
+                        <div class="example-translation">(따라서 모든 도시가 소음 감소 정책을 시급히 채택해야 한다)</div>
+                    </div>
+                </div>
+
+                <div class="example-container" style="border-color: var(--warning-color);">
+                    <h3 style="color: var(--warning-color); font-weight: 700; margin-bottom: 1.5rem;">예시 2: 청소년 스마트폰 중독</h3>
+
+                    <div class="example-step" style="border-left-color: var(--danger-color);">
+                        <div class="example-label" style="color: var(--danger-color);">📍 문제 제기:</div>
+                        <div class="example-text">"Smartphone addiction among teenagers has become a global crisis."</div>
+                        <div class="example-translation">(청소년의 스마트폰 중독이 글로벌 위기가 되었다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--warning-color);">
+                        <div class="example-label" style="color: var(--warning-color);">⚠️ 문제 심화:</div>
+                        <div class="example-text">"Studies show 60% of teens experience anxiety without their phones, affecting academic performance and social skills."</div>
+                        <div class="example-translation">(연구에 따르면 60%의 십대가 스마트폰 없이 불안을 느끼며 학업과 사회성에 영향을 준다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--primary-color);">
+                        <div class="example-label" style="color: var(--primary-color);">✅ 해결 전환:</div>
+                        <div class="example-text">"The solution lies in 'digital detox' programs and structured screen time."</div>
+                        <div class="example-translation">(해결책은 '디지털 디톡스' 프로그램과 체계적 화면 사용 시간에 있다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--accent-color);">
+                        <div class="example-label" style="color: var(--accent-color);">📈 해결 근거:</div>
+                        <div class="example-text">"Schools that implemented phone-free zones saw a 25% improvement in student focus and wellbeing."</div>
+                        <div class="example-translation">(스마트폰 금지 구역을 도입한 학교에서 학생 집중력과 웰빙이 25% 향상됐다)</div>
+                    </div>
+
+                    <div class="example-step" style="border-left-color: var(--secondary-color);">
+                        <div class="example-label" style="color: var(--secondary-color);">🎯 행동 촉구:</div>
+                        <div class="example-text">"Parents and educators must work together to establish healthy digital habits."</div>
+                        <div class="example-translation">(부모와 교육자가 협력하여 건강한 디지털 습관을 확립해야 한다)</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ps-passage" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">📄 Problem-Solution 예시 지문</h2>
+            <p class="section-subtitle">실제 수능 스타일의 완성된 지문으로 구조를 익혀보자!</p>
+
+            <div class="card" style="border-color: var(--warning-color);">
+                <h3 class="card-title" style="color: var(--warning-color);"><i class="fas fa-file-alt"></i>예시 지문 1: 식량 낭비 문제</h3>
+                <div style="background: var(--light-bg); padding: 2rem; border-radius: 12px; border-left: 6px solid var(--danger-color); margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.9;">
+                    <p><span style="background: #fee2e2; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[문제 제기]</span> Food waste has emerged as one of the most pressing environmental challenges of our time. Globally, approximately one-third of all food produced for human consumption is lost or wasted each year. <span style="background: #fef3c7; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[문제 심화]</span> This staggering amount not only represents a massive loss of resources — including water, land, and energy used in production — but also contributes significantly to greenhouse gas emissions. When food decomposes in landfills, it releases methane, a gas far more potent than carbon dioxide in trapping heat. <span style="background: #d1fae5; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[해결 전환]</span> However, individuals and communities have the power to dramatically reduce food waste through simple yet effective strategies. <span style="background: #dbeafe; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[해결 근거]</span> Meal planning, for instance, helps households purchase only what they need, reducing waste by up to 40%. Additionally, apps that connect surplus food from restaurants to consumers have already saved millions of meals from being discarded in cities like Copenhagen and Seoul. <span style="background: #ede9fe; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[행동 촉구]</span> Therefore, by making conscious choices every day, each of us can play a meaningful role in solving this global crisis.</p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem;">
+                    <div style="background: #fee2e2; padding: 1rem; border-radius: 8px; text-align: center;"><strong style="color: var(--danger-color);">🔴 문제 제기</strong><br>식량 낭비 = 심각한 환경 문제</div>
+                    <div style="background: #fef3c7; padding: 1rem; border-radius: 8px; text-align: center;"><strong style="color: var(--warning-color);">🟡 문제 심화</strong><br>자원 낭비 + 온실가스 배출</div>
+                    <div style="background: #d1fae5; padding: 1rem; border-radius: 8px; text-align: center;"><strong style="color: var(--accent-color);">🟢 해결 전환</strong><br>개인·커뮤니티 실천 가능</div>
+                    <div style="background: #dbeafe; padding: 1rem; border-radius: 8px; text-align: center;"><strong style="color: #3b82f6;">🔵 해결 근거</strong><br>식사 계획 + 앱 활용</div>
+                    <div style="background: #ede9fe; padding: 1rem; border-radius: 8px; text-align: center;"><strong style="color: var(--primary-color);">🟣 행동 촉구</strong><br>일상적 선택으로 위기 해결</div>
+                </div>
+            </div>
+
+            <div class="card" style="border-color: var(--warning-color); margin-top: 2rem;">
+                <h3 class="card-title" style="color: var(--warning-color);"><i class="fas fa-file-alt"></i>예시 지문 2: 도시 고독 문제</h3>
+                <div style="background: var(--light-bg); padding: 2rem; border-radius: 12px; border-left: 6px solid var(--danger-color); margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.9;">
+                    <p><span style="background: #fee2e2; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[문제 제기]</span> Despite being more connected than ever through technology, modern urban residents are experiencing an unprecedented epidemic of loneliness. <span style="background: #fef3c7; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[문제 심화]</span> Research by the American Psychological Association reveals that chronic loneliness is as harmful to health as smoking 15 cigarettes a day, increasing the risk of premature death by 26%. In densely populated cities, paradoxically, the sense of isolation grows stronger as people interact increasingly through screens rather than face-to-face. <span style="background: #d1fae5; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[해결 전환]</span> Fortunately, urban design and community initiatives offer promising solutions to this growing crisis. <span style="background: #dbeafe; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[해결 근거]</span> Cities like Vienna have introduced "community living rooms" — shared public spaces where strangers are encouraged to interact — and reported a measurable increase in residents' sense of belonging. Similarly, neighborhood programs that promote in-person activities such as community gardening and local festivals have proven effective in building social bonds. <span style="background: #ede9fe; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[행동 촉구]</span> To combat this silent epidemic, policymakers must prioritize human connection as a core component of urban development.</p>
+                </div>
+                <div style="background: #fef3c7; padding: 1.5rem; border-radius: 12px; border: 2px solid var(--warning-color);">
+                    <strong style="color: var(--warning-color); font-size: 1.1rem;">📝 이 지문의 주제(요지)는?</strong><br><br>
+                    <span style="color: var(--text-color);">도시의 고독 문제를 해결하기 위해서는 공공 공간 설계와 커뮤니티 프로그램을 통한 대면 교류 활성화가 필요하다.</span><br><br>
+                    <strong style="color: var(--primary-color);">✅ 핵심: Solution 파트(Fortunately 이후)에서 주제가 드러난다!</strong>
+                </div>
+            </div>
+
+            <div class="card" style="border-color: var(--warning-color); margin-top: 2rem;">
+                <h3 class="card-title" style="color: var(--warning-color);"><i class="fas fa-file-alt"></i>예시 지문 3: 플라스틱 오염 (수능형 빈칸 추론)</h3>
+                <div style="background: var(--light-bg); padding: 2rem; border-radius: 12px; border-left: 6px solid var(--danger-color); margin-bottom: 1.5rem; font-size: 1.05rem; line-height: 1.9;">
+                    <p><span style="background: #fee2e2; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[문제 제기]</span> Single-use plastics have become one of the defining environmental disasters of our era. Every year, over 8 million metric tons of plastic enter the world's oceans, endangering marine ecosystems and entering the food chain through microplastics. <span style="background: #fef3c7; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[문제 심화]</span> Scientists estimate that by 2050, there will be more plastic in the ocean than fish by weight if current trends continue. The economic cost of plastic pollution to fisheries, tourism, and coastal communities already exceeds $13 billion annually. <span style="background: #d1fae5; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[해결 전환]</span> Yet the most powerful weapon against this crisis is not a new technology but a shift in <span style="background: #ede9fe; padding: 6px 20px; border-radius: 4px; font-weight: 700; border: 2px dashed var(--primary-color);">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>. <span style="background: #dbeafe; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[해결 근거]</span> Countries like Rwanda and Bangladesh, which implemented strict bans on plastic bags, witnessed dramatic drops in plastic waste within months. Consumer choices — opting for reusable bags, bottles, and containers — collectively reduce plastic demand far more effectively than any recycling program alone. <span style="background: #ede9fe; padding: 2px 6px; border-radius: 4px; font-weight: 700;">[행동 촉구]</span> Therefore, solving the plastic crisis demands not just policy changes but a fundamental transformation in how individuals think about and use disposable materials.</p>
+                </div>
+                <div class="answer-box" style="background-color: var(--warning-color);">
+                    빈칸 정답: <strong>consumer behavior (소비자 행동/습관)</strong><br>
+                    <span style="font-size: 0.95rem; opacity: 0.9;">→ Solution 파트의 흐름: "기술이 아닌 ___의 변화" + 근거: 소비자 선택이 효과적</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="ps-topics" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">💡 Problem-Solution 자주 나오는 주제들</h2>
+
+            <div class="card">
+                <h3 class="card-title"><i class="fas fa-fire"></i>🔥 빈출 Problem-Solution 소재</h3>
+                <div class="topics-grid">
+                    <div class="topic-tag" style="background-color: var(--warning-color);">환경 오염 → 친환경 정책·기술 도입</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">스마트폰 중독 → 디지털 디톡스 프로그램</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">도시 고독 → 커뮤니티 공간·프로그램</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">식량 낭비 → 식사 계획·앱 활용</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">청소년 비만 → 운동 교육·건강 식단</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">업무 번아웃 → 마음챙김·휴식 문화</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">교육 불평등 → 온라인 교육·무상 교육</div>
+                    <div class="topic-tag" style="background-color: var(--warning-color);">정보 과부하 → 미디어 리터러시 교육</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="ps-strategy" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">🏆 Problem-Solution 완벽 공략법</h2>
+
+            <div class="steps-container">
+                <div class="step-card" style="border-color: var(--danger-color);">
+                    <div class="step-number" style="color: var(--danger-color);">Step 1</div>
+                    <div class="step-title">문제 파악</div>
+                    <div class="step-description">
+                        첫 문장의 "문제" = 글의 핵심 소재<br>
+                        절대 이게 주제가 아니다!<br>
+                        <span style="color: var(--danger-color); font-weight: 700;">문제만 이해하고 넘어가라!</span>
+                    </div>
+                </div>
+                <div class="step-card" style="border-color: var(--accent-color);">
+                    <div class="step-number" style="color: var(--accent-color);">Step 2</div>
+                    <div class="step-title">전환 신호 포착</div>
+                    <div class="step-description">
+                        "However / Fortunately / The key is" = Solution 시작<br>
+                        <span style="color: var(--accent-color); font-weight: 700;">여기서 주제가 나온다!</span>
+                    </div>
+                </div>
+                <div class="step-card" style="border-color: var(--primary-color);">
+                    <div class="step-number" style="color: var(--primary-color);">Step 3</div>
+                    <div class="step-title">선택지 분석</div>
+                    <div class="step-description">
+                        ❌ 문제만 언급하는 선택지 = 오답<br>
+                        ✅ Solution의 핵심을 담은 선택지 = 정답
+                    </div>
+                </div>
+            </div>
+
+            <div class="golden-rule">
+                <h3>🔑 황금 공식: Problem-Solution</h3>
+                <div style="text-align: center; font-size: 1.2rem; font-weight: 600; line-height: 2.2;">
+                    주제 = Problem이 아닌 <span style="color: var(--primary-color);">Solution!</span><br>
+                    정답 = 해결책·방안을 담은 선택지<br>
+                    "However/Fortunately" 이후 = 글의 핵심
+                </div>
+            </div>
+
+            <div class="comparison-grid">
+                <div class="comparison-card trap-card">
+                    <div class="comparison-title">🚨 오답 함정 유형</div>
+                    <ul class="bullet-list">
+                        <li>문제의 심각성만 언급한 선택지</li>
+                        <li>문제의 원인에만 집중한 선택지</li>
+                        <li>해결책 없이 문제를 비판하는 선택지</li>
+                        <li>너무 지엽적인 세부 사항 선택지</li>
+                    </ul>
+                </div>
+                <div class="comparison-card truth-card">
+                    <div class="comparison-title">🟢 정답 패턴 유형</div>
+                    <ul class="bullet-list">
+                        <li>문제 + 해결책을 모두 포함한 선택지</li>
+                        <li>Solution의 핵심 키워드가 있는 선택지</li>
+                        <li>행동 촉구·변화 필요성을 담은 선택지</li>
+                        <li>글 전체의 흐름을 요약하는 선택지</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="ps-checklist" class="content-section">
+            <h2 class="section-title" style="color: var(--warning-color); border-bottom-color: var(--warning-color);">🎯 Problem-Solution 마스터 체크리스트</h2>
+
+            <div class="grid-2">
+                <div class="checklist" style="border-color: var(--danger-color); background: #fff5f5;">
+                    <h3 style="color: var(--danger-color); font-weight: 700; margin-bottom: 2rem; text-align: center;">🔴 Problem 파트 마스터 확인</h3>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check1">
+                        <label for="ps-check1">"A serious problem / challenge" 보면 즉시 PS 구조 의심</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check2">
+                        <label for="ps-check2">문제의 심각성(통계·사례)을 빠르게 파악하고 넘기기</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check3">
+                        <label for="ps-check3">문제 파트는 주제가 아님을 명심 — 선택지에서 배제</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check4">
+                        <label for="ps-check4">문제 → 해결 전환 신호어(However/Fortunately) 즉시 포착</label>
+                    </div>
+                </div>
+
+                <div class="checklist" style="border-color: var(--accent-color); background: #f0fdf4;">
+                    <h3 style="color: var(--accent-color); font-weight: 700; margin-bottom: 2rem; text-align: center;">🟢 Solution 파트 마스터 확인</h3>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check5">
+                        <label for="ps-check5">Solution 시작 신호 발견 시 집중도 최대로 높이기</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check6">
+                        <label for="ps-check6">구체적 해결책(키워드)을 정확히 파악하기</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check7">
+                        <label for="ps-check7">해결책의 효과(근거)를 통해 Solution 방향 확인</label>
+                    </div>
+                    <div class="checklist-item">
+                        <input type="checkbox" id="ps-check8">
+                        <label for="ps-check8">주제 = Solution의 핵심을 담은 선택지로 답 선택</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="formula-box" style="background-color: var(--warning-color);">
+                <div class="formula-text">통념반박 + Problem-Solution = 수능 영어 완전 정복!</div>
+                <div class="formula-subtext">두 구조만 마스터하면 독해 문제의 95%가 보인다</div>
+            </div>
+        </section>
+
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // 네비게이션 기능
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('.content-section');
+
+            // 스크롤 시 활성 섹션 업데이트
+            const observerOptions = {
+                root: null,
+                rootMargin: '-50px 0px -50px 0px',
+                threshold: 0.3
+            };
+
+            const sectionObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const activeLink = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+                        if (activeLink) {
+                            navLinks.forEach(link => link.classList.remove('active'));
+                            activeLink.classList.add('active');
+                        }
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                sectionObserver.observe(section);
+            });
+
+            // 네비게이션 클릭 이벤트
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    const targetSection = document.getElementById(targetId);
+                    
+                    if (targetSection) {
+                        window.scrollTo({
+                            top: targetSection.offsetTop - 30,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+
+            // 스텝 카드 애니메이션
+            const stepCards = document.querySelectorAll('.step-card');
+            stepCards.forEach(card => {
+                card.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-10px) scale(1.03)';
+                });
+                
+                card.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+
+            // 체크리스트 기능
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            checkboxes.forEach(checkbox => {
+                checkbox.addEventListener('change', function() {
+                    if (this.checked) {
+                        this.parentElement.style.backgroundColor = '#e0f2fe';
+                        this.parentElement.style.borderLeft = '4px solid var(--primary-color)';
+                        this.parentElement.style.transform = 'translateX(5px)';
+                    } else {
+                        this.parentElement.style.backgroundColor = 'var(--card-background)';
+                        this.parentElement.style.borderLeft = '';
+                        this.parentElement.style.transform = '';
+                    }
+                });
+            });
+
+            // 스크롤 애니메이션
+            const animateOnScroll = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, {
+                threshold: 0.1,
+                rootMargin: '0px 0px -30px 0px'
+            });
+
+            // 카드 요소들에 애니메이션 적용
+            const cards = document.querySelectorAll('.card, .example-container, .checklist, .practice-container');
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+                animateOnScroll.observe(card);
+            });
+
+            // 하이라이트 박스 애니메이션
+            const highlightBoxes = document.querySelectorAll('.highlight-box, .formula-box, .golden-rule');
+            highlightBoxes.forEach(box => {
+                box.style.opacity = '0';
+                box.style.transform = 'scale(0.95)';
+                box.style.transition = 'opacity 1s ease, transform 1s ease';
+                animateOnScroll.observe(box);
+            });
+        });
+    </script>
+</body>
+</html>
